@@ -1,0 +1,73 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav {
+    background: #111;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #00adb5;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+}
+
+/* HOME */
+#home {
+    background: linear-gradient(to right, #222, #444);
+    color: white;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+#home p {
+    font-size: 20px;
+}
+
+/* ABOUT */
+#about {
+    background: #f4f4f4;
+}
+
+/* PROJECTS */
+#projects div {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* CONTACT */
+#contact {
+    background: #222;
+    color: white;
+}
+
+/* HEADINGS */
+h2 {
+    margin-bottom: 20px;
+}
